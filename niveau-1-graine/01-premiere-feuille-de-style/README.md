@@ -92,7 +92,9 @@ Les numéros ci-dessous correspondent aux commentaires `TODO` des fichiers.
 
 7. Sur `index.html`, faites un clic droit sur le titre → **Inspecter** (ou `F12`).
    - Dans le panneau **Styles** (à droite ou en bas), retrouvez votre règle `h1` et le nom du fichier `style.css` avec son numéro de ligne.
-   - Décochez la case devant `color` : que se passe-t-il ? Recochez-la.
+   - Décochez la case devant `color` : que se passe-t-il ? 
+   ** Le texte contenu dans <h1></h1> change de couleur.
+   Recochez-la.
    - Cliquez sur le petit carré de couleur et choisissez une autre couleur : la page change en direct.
    - Rechargez la page (`F5`) : la couleur d'origine revient. **Les changements faits dans F12 ne sont jamais enregistrés** : c'est un terrain d'essai, la vraie modification se fait dans VS Code.
 
