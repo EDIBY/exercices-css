@@ -121,15 +121,15 @@ h2 {                   /* sélecteur : QUELS éléments on habille           */
 
 ## Critères de réussite
 
-- [ ] Le fichier `css/style.css` existe (dossier et fichier en minuscules).
-- [ ] `index.html` et `recettes.html` contiennent `<link rel="stylesheet" href="css/style.css">` dans leur `<head>`.
-- [ ] Il ne reste aucun attribut `style` ni aucune balise `<style>` dans les pages HTML.
-- [ ] Les deux pages ont le même habillage : fond crème, titre principal vert et centré, sous-titres bruns, liens en gras.
-- [ ] Chaque règle respecte la syntaxe : sélecteur, `{`, `propriété: valeur;`, `}`.
-- [ ] La feuille de style est indentée (2 espaces) et contient au moins 3 commentaires.
-- [ ] J'ai modifié une couleur en direct dans F12 et j'ai compris que ce changement n'est pas enregistré.
-- [ ] J'ai provoqué puis corrigé l'erreur 404 de l'étape 8.
-- [ ] Le validateur CSS du W3C n'affiche aucune erreur.
+- [x] Le fichier `css/style.css` existe (dossier et fichier en minuscules).
+- [x] `index.html` et `recettes.html` contiennent `<link rel="stylesheet" href="css/style.css">` dans leur `<head>`.
+- [x] Il ne reste aucun attribut `style` ni aucune balise `<style>` dans les pages HTML.
+- [x] Les deux pages ont le même habillage : fond crème, titre principal vert et centré, sous-titres bruns, liens en gras.
+- [x] Chaque règle respecte la syntaxe : sélecteur, `{`, `propriété: valeur;`, `}`.
+- [x] La feuille de style est indentée (2 espaces) et contient au moins 3 commentaires.
+- [x] J'ai modifié une couleur en direct dans F12 et j'ai compris que ce changement n'est pas enregistré.
+- [x] J'ai provoqué puis corrigé l'erreur 404 de l'étape 8.
+- [x] Le validateur CSS du W3C n'affiche aucune erreur.
 
 ## Indices
 
@@ -137,10 +137,17 @@ h2 {                   /* sélecteur : QUELS éléments on habille           */
 <summary>Indice 1 — Mon CSS ne s'applique pas du tout !</summary>
 
 Vérifiez dans l'ordre :
-- Les **deux** fichiers (`.html` et `.css`) sont-ils enregistrés ? (un point blanc sur l'onglet de VS Code = non enregistré)
+- Les **deux** fichiers (`.html` et `.css`) sont-ils enregistrés ? 
+**Oui**
+(un point blanc sur l'onglet de VS Code = non enregistré)
 - La balise `<link>` est-elle bien **dans le `<head>`** ?
-- Le chemin est-il exact ? Le fichier `style.css` doit être dans un dossier `css` placé **à côté** de `index.html`. Attention aux majuscules et aux fautes de frappe.
-- Le fichier ne s'appelle-t-il pas `style.css.txt` ? (affichez les extensions de fichiers dans votre explorateur)
+**Oui**
+- Le chemin est-il exact ? 
+**Oui**
+Le fichier `style.css` doit être dans un dossier `css` placé **à côté** de `index.html`. Attention aux majuscules et aux fautes de frappe.
+- Le fichier ne s'appelle-t-il pas `style.css.txt` ?
+**Non**
+ (affichez les extensions de fichiers dans votre explorateur)
 - Onglet **Réseau** de F12 : le fichier CSS est-il en 404 ?
 
 </details>
