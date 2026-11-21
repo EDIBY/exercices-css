@@ -184,7 +184,14 @@ Chaque règle ne vise que les éléments désignés par son sélecteur. La règl
 ## Questions de compréhension
 
 1. Quelle est la différence de rôle entre le HTML et le CSS ?
+**HTML permet d'écrire le text et ajouté les éléments sur nos pages web, CSS permet d'organiser, notre page, définit la police et la couleur de nos texts, les fonds de page, la tailles des mots.**
+
 2. Citez les trois façons d'ajouter du CSS à une page. Laquelle choisir pour un site de plusieurs pages, et pourquoi ?
+** Ecrit directement un style dans les balises.
+Ecrit un style dans le <head></head>.
+Créer un fichier css externe et utilisé un link dans le html pour le relier.
+Créer un fichier externe, il allège le fichier html, il est gardé en mémoire cache par le navigateur, reduit les lignes du fichier html et nous évites les répétitions.
+
 3. Dans `color: #2e7d32;`, quel est le nom de la propriété ? Et la valeur ? Comment s'appelle l'ensemble ?
 4. Pourquoi une page « sans CSS » affiche-t-elle quand même des titres en gras et des liens bleus ?
 5. Toute la mise en forme a disparu d'un coup : quelle est la cause la plus probable, et comment la vérifier ?
