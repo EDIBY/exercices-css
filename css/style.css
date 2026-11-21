@@ -1,25 +1,45 @@
+/*Le fichier style permet d'organiser le contenu des pages web
+et définit le visuel en regulant la couleur, la taille des textes, 
+la position des éléments, la police des texts et bien d'autres. 
+il est utilisé par les pages html auxquelles il est lié.  */
+
+
+/*Definit la couleur du fond de notre page web, la coleur des éléments, la police de texts 
+du contenu de <body></body> de notre page htlm */
 body {
     background-color: #fffaf0;
     text-decoration-color: #1f2a1f;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
+/*Definit la position des éléments contenus dans <header></header> de notre page htlm*/
 header {
     text-align: center;
 }
+
+/*Definit la coleur et la police du text contenu dans <h1></h1> de notre page htlm*/
 
 h1 {
     color:#2e7d32 ;
     font-size: 2.5rem;
 }
+
+/*Definit la coleur et la police du text contenu dans <h2></h2> de notre page htlm*/
+
 h2 {
     color:#6d4c41 ;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
+
+/*Definit la coleur et la forme du lien contenu dans <a></a> de notre page htlm*/
+
 a{
     color:#1b5e20 ;
     font-weight: bold;
 }
+
+/*Definit la coleur et la taille du text contenu dans <footer></footer> de notre page htlm*/
+
 footer{
     text-align: center;
     font-size: 0.9rem;
