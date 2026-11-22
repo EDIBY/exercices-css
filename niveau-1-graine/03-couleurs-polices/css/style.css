@@ -67,13 +67,30 @@ figcaption{
 }
 
 /* TODO 7 : l'encadré .astuce */
-
+.astuce{
+  background-color: var(--soleil);
+  background-color: (249 168 37/0.2);
+}
 
 /* TODO 8 : les liens */
-
+ul {
+  color: var(--vert-fonce);
+  text-decoration-color: var(--soleil);
+}
 
 /* TODO 9 : la longueur des lignes du contenu principal */
-
+header{
+  max-width: 70ch;
+  margin: 0 auto;
+}
+main{
+  max-width: 70ch;
+  margin: 0 auto;
+}
+footer{
+  max-width: 70ch;
+  margin: 0 auto;
+}
 
 /* ----- Déjà fait : les images (on verra pourquoi à l'exercice 04) ----- */
 figure {
