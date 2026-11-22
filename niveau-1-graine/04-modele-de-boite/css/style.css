@@ -64,7 +64,13 @@ main{
 }
 
 /* TODO 4 : chaque .sachet devient une carte */
-
+.sachet{
+  background-color: #ffffff;
+  border: 2px solid var(--bordure);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
 
 /* TODO 6 : les images des sachets */
 
