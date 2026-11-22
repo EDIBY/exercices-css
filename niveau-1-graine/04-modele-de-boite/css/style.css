@@ -63,7 +63,7 @@ header{
 
 /* TODO 3 {: le contenu principal : une colonne de 40rem maximum, centrée */
 main{
-  max-width: 80rem;
+  max-width: 40rem;
   margin: 0 auto;
   padding: 0 1rem;
 }
@@ -75,6 +75,7 @@ main{
   border-radius: 12px;
   padding: 1.5rem;
   margin-bottom: 2rem;
+  margin-top: 2rem;
 }
 
 /* TODO 6 : les images des sachets */
