@@ -24,6 +24,7 @@ body {
   color: var(--texte);
   font-family: var(--police-texte);
   line-height: 1.6;
+  margin: 0;
 }
 
 h1,
