@@ -63,7 +63,7 @@ header{
 
 /* TODO 3 {: le contenu principal : une colonne de 40rem maximum, centrée */
 main{
-  max-width: 40rem;
+  max-width: 80rem;
   margin: 0 auto;
   padding: 0 1rem;
 }
@@ -87,10 +87,28 @@ main{
 }
 
 /* TODO 7 : le badge */
-
+.badge {
+  background-color: var(--soleil);
+  border-radius: 999px;
+  padding: 0.6rem 0.75rem;
+  margin: 1rem;
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  margin-right: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
 
 /* TODO 8 : l'ombre des cartes (ajoutez-la dans la règle .sachet) */
-
+.sachet{
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+}
 
 /* TODO 9 : le pied de page */
-
+footer{
+  margin-top: 3rem;
+  padding: 1.5rem 1rem;
+  border-top: 2px solid var(--bordure);
+  text-align: center;
+}
