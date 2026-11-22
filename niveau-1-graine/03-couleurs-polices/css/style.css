@@ -19,20 +19,52 @@
 
 /* TODO 2 : fond, couleur du texte, police du texte et interligne de toute la page */
 body {
-
+  background-color: var(--creme);
+  color: var(--texte);
+  font-style: var(--police-texte);
+  line-height: 1.6;
 }
 
 /* TODO 3 : police et couleur des grands titres (h1 et h2) */
+h1{
+  font-size: 2.5rem;
+  font-family: var(----police-titres);
+  color: var(--vert);
+}
 
+h2 {
+  font-size:1.75rem ;
+  font-family: var(----police-titres);
+color: var(--vert);
+}
 
 /* TODO 4 : tailles des titres en rem (h1, h2, h3) */
-
+h1{
+  font-size: 2.5rem;
+}
+h2{
+  font-size: 1.75rem;
+}
+h3{
+  font-size: 1rem;
+}
 
 /* TODO 5 : les intertitres h3 (Ingrédients, Préparation) : majuscules, espacés, couleur d'accent */
-
+h3{
+  text-transform: uppercase;
+}
 
 /* TODO 6 : la ligne d'informations .infos */
-
+.infos {
+  color: var(--terre);
+  font-size: 0.9rem;
+  font-style:italic;
+}
+figcaption{
+  color: var(--terre);
+  font-size: 0.9rem;
+  font-style: italic;
+}
 
 /* TODO 7 : l'encadré .astuce */
 
