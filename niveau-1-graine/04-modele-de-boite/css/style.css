@@ -24,7 +24,6 @@ body {
   color: var(--texte);
   font-family: var(--police-texte);
   line-height: 1.6;
-  margin: 0;
 }
 
 h1,
@@ -46,7 +45,9 @@ h2 {
 /* ----- À vous : le modèle de boîte ----- */
 
 /* TODO 1 : supprimez la marge par défaut du body */
-
+body{
+  margin: 0;
+}
 
 /* TODO 2 : l'en-tête : fond vert clair, bordure basse, marges intérieures, texte centré */
 
