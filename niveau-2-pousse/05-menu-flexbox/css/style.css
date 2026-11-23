@@ -76,16 +76,24 @@ footer {
 /* ===== MENU ===== */
 .menu {
   /* TODO 1 : retirer les puces, la marge et le retrait de la liste */
-
+list-style: none;
+margin: 0;
+padding: 0;
   /* TODO 2 : placer les éléments de la liste côte à côte, avec un espace entre eux */
-
+display: flex;
+gap: 0.5rem;
   /* TODO 8 : autoriser le passage à la ligne */
-
+flex-wrap: wrap;
 }
 
 /* TODO 3 : des liens qui ressemblent à des boutons */
 .menu a {
-
+display: block;
+padding: 1rem 1.5rem;
+border-radius: 200px;
+font-weight: bold ;
+color: var(--vert-fonce); 
+text-decoration: none;
 }
 
 /* TODO 6 : survol à la souris (:hover) et focus au clavier (:focus-visible) */
