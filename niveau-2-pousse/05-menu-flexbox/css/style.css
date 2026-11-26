@@ -65,7 +65,7 @@ justify-content: space-between;
   /* TODO 8 : autoriser le passage à la ligne + un espace entre le logo et le menu */
 align-items: center;
 flex-wrap: wrap;
-gap:10px;
+gap: 10px;
 }
 
 /* TODO 4 : l'image et le nom du site côte à côte, centrés verticalement, espacés */
