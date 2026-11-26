@@ -31,3 +31,8 @@ footer{
     text-align: center;
     font-size: 0.9rem;
 }
+
+/* Agrandir les interlignes entre les éléments des listes. */
+li{
+    line-height: 1.6;
+}
