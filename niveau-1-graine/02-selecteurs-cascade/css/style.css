@@ -44,10 +44,18 @@ color:#b71c1c ;
 font-weight: bold;
 }
 
-
 /* TODO 9 : sélecteur d'IDENTIFIANT — #conseil */
+#conseil{
+  background-color:#fff8e1 ;
+  color:#6d4c41 ;
+  border: 3px dashed #f9a825 ;
+  padding: 05rem 1rem;
+}
 
 
 /* TODO 11 : sélecteur DESCENDANT — les <h2> qui sont DANS #conseil, en brun #6d4c41 */
 
 
+#conseil h2 {
+  color: #6d4c41;
+}
