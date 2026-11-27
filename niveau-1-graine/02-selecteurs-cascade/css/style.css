@@ -34,7 +34,15 @@ h1, h2 {
 }
 
 /* TODO 8 : .facile en vert foncé #1b5e20 ; .difficile en rouge #b71c1c et en gras */
+.facile{
+ color: #1b5e20; 
+ font-weight: bold;
+}
 
+.difficile{
+color:#b71c1c ;
+font-weight: bold;
+}
 
 
 /* TODO 9 : sélecteur d'IDENTIFIANT — #conseil */
