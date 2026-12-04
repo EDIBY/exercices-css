@@ -6,10 +6,11 @@
    
 /* TODO 5 : la règle box-sizing s'écrit ICI, tout en haut du fichier (étape 5) */
 *,
-   *::before,
-   *::after{
-    box-sizing: border-box;
-   }
+*::before,
+*::after{
+  box-sizing: border-box;
+
+}
 
 /* ----- Déjà fait : la charte graphique (exercice 03) ----- */
 :root {
@@ -77,7 +78,12 @@ main {
 }
 
 /* TODO 6 : les images des sachets */
-
+.sachet img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem; 
+}
 
 /* TODO 7 : le badge */
 
