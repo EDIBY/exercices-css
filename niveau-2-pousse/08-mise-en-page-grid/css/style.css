@@ -42,7 +42,21 @@ body {
 }
 
 /* TODO 1 : donner un nom de zone (grid-area) à header, nav, main, aside et footer */
-
+header{
+  grid-area: entete;
+}
+nav{
+  grid-area: menu;
+}
+main{
+  grid-area: contenu;
+}
+aside{
+  grid-area: encadre;
+}
+footer{
+  grid-area: pied;
+}
 
 /* ===== EN-TÊTE (décor fourni) ===== */
 header {
