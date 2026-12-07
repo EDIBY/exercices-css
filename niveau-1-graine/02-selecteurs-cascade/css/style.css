@@ -12,7 +12,7 @@ body {
 
 /* TODO 4 : sélecteur de BALISE — tous les <h2> en vert #2e7d32 */
 h2 {
-  color:#2e7d32 ;
+  color: green;
 }
 
 /* TODO 5 : REGROUPEMENT — <h1> et <h2> avec la police Georgia, "Times New Roman", serif */
