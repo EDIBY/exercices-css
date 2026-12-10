@@ -86,7 +86,16 @@ main{
 }
 
 /* TODO 7 : le badge */
-
+.badge {
+  background-color: var(--soleil);
+  border-radius: 999px;
+  padding: 0.2rem 0.75rem;
+  margin-right: .5rem;
+  font-size: .8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+ display: inline-block;
+}
 /* TODO 8 : l'ombre des cartes (ajoutez-la dans la règle .sachet) */
 
 /* TODO 9 : le pied de page */
