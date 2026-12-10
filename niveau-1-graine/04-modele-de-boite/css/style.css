@@ -57,7 +57,11 @@ header{
   margin-bottom: 2rem;
 }
 /* TODO 3 {: le contenu principal : une colonne de 40rem maximum, centrée */
-
+main{
+  min-width: 40rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
 
 /* TODO 4 : chaque .sachet devient une carte */
 
