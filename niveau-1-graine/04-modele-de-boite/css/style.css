@@ -50,7 +50,12 @@ body{
   margin: 0;
 }
 /* TODO 2 : l'en-tête : fond vert clair, bordure basse, marges intérieures, texte centré */
-
+header{
+  background-color: var(--vert-clair);
+  border-bottom: 4px solid var(--vert);
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+}
 /* TODO 3 {: le contenu principal : une colonne de 40rem maximum, centrée */
 
 
