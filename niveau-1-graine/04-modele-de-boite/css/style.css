@@ -5,7 +5,11 @@
 
    
 /* TODO 5 : la règle box-sizing s'écrit ICI, tout en haut du fichier (étape 5) */
-
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 /* ----- Déjà fait : la charte graphique (exercice 03) ----- */
 :root {
@@ -69,6 +73,7 @@ main{
   border: 2px solid var(--bordure);
   border-radius: 12px;
   padding: 1.5rem 2rem;
+  width: 300px;
 }
 
 /* TODO 6 : les images des sachets */
